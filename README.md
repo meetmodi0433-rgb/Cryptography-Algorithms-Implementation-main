@@ -1,13 +1,3 @@
-<h1 align="center">🔑 Cryptography Algorithms Implementation 🚀</h1>
-<p align="center">
-  <b>Internship Project for <a href="http://codectechnologies.in/">Codec Technologies</a></b><br>
-  <b>Learn, implement, and test core cryptography algorithms in Python!</b> ⚡<br>
-  Covers AES, RSA, and Hashing (MD5, SHA-256, SHA-512) with examples & tests.<br>
-  <sub>Tech Stack: Python, PyCryptodome, Pytest</sub>
-</p>
-
----
-
 ### 🧠 Introduction
 
 Developed as part of my internship with **Codec Technologies**, this project provides **hands-on implementations of cryptography algorithms**.  
@@ -45,7 +35,7 @@ It demonstrates encryption, decryption, and hashing with a simple Python structu
 #### 🛠️ Setup:
 ```bash
 # Clone and setup
-git clone https://github.com/Neecool/Cryptography-Algorithms-Implementation.git
+git clone https://github.com/meetmodi0433-rgb/Cryptography-Algorithms-Implementation.git
 cd Cryptography-Algorithms-Implementation
 
 # Install dependencies
@@ -94,12 +84,6 @@ Cryptography-Algorithms-Implementation/
 
 ---
 
-### ✍️ Developer
-
-> [Nikulkumar Suthar](https://github.com/Neecool)
-> Intern at [Codec Technologies](http://codectechnologies.in/)  
-
----
 
 ### 📜 Acknowledgments
 - Thanks to [Codec Technologies](http://codectechnologies.in/) for the internship opportunity
